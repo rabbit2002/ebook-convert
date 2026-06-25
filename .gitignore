@@ -1,0 +1,12 @@
+# 火山引擎凭证（含真实 AK/SK，切勿提交）
+volc_config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 转换输入 / 产物（不应进工具仓）
+*.pdf
+*.epub
